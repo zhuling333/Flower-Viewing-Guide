@@ -1,0 +1,11 @@
+{
+  "name": "flower-viewing-guide",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:gitee": "npm run build && cd dist && git init && git add . && git commit -m 'deploy' && git remote add origin YOUR_GITEE_REPO_URL && git push -f origin master:gh-pages",
+    "deploy:github": "npm run build && cd dist && git init && git add . && git commit -m 'deploy' && git remote add origin YOUR_GITHUB_REPO_URL && git push -f origin master:gh-pages"
+  }
+}

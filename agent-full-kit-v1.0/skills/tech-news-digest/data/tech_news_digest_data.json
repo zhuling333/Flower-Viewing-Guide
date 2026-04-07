@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "timestamp": "2026-04-05T08:37:04.990180",
+      "command": "fetch",
+      "input": "--source hackernews --limit 15",
+      "status": "completed"
+    },
+    {
+      "timestamp": "2026-04-05T08:37:12.198465",
+      "command": "digest",
+      "input": "--focus testing automation --period today",
+      "status": "completed"
+    }
+  ],
+  "created": "2026-04-05T08:37:04.990180",
+  "tool": "tech-news-digest"
+}
